@@ -19,14 +19,12 @@ function removeDirSync(targetDir) {
   }
 }
 
-const distDir = path.join(__dirname, '..', 'dist');
-try {
-  removeDirSync(distDir);
-} catch (err) {
+for (const directory of ['dist', 'site/generated']) {
+  const target = path.join(__dirname, '..', directory);
   try {
-    fs.rmSync(distDir, { recursive: true, force: true, maxRetries: 3 });
-  } catch (e) {
-    // ignore
+    removeDirSync(target);
+  } catch {
+    fs.rmSync(target, { recursive: true, force: true, maxRetries: 3 });
   }
 }
 

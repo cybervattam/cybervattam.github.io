@@ -34,9 +34,6 @@ jobs:
       - name: Build site
         run: npm run build
 
-      - name: Write CNAME
-        run: echo 'cybervattam.com' > dist/CNAME
-
       - name: Upload site artifact
         uses: actions/upload-artifact@v7
         with:

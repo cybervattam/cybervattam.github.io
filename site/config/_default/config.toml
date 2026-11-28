@@ -5,6 +5,19 @@ defaultContentLanguageInSubdir = false
 enableRobotsTXT = true
 disableKinds = ["RSS", "taxonomy", "term"]
 
+[[module.mounts]]
+source = "generated"
+target = "static"
+
+[[module.mounts]]
+source = "static"
+target = "static"
+
+[[server.headers]]
+for = "/**"
+  [server.headers.values]
+  X-Content-Type-Options = "nosniff"
+
 [outputFormats.TagList]
 mediaType = "application/json"
 baseName = "tags"

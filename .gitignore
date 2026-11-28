@@ -93,6 +93,8 @@ typings/
 
 # Compiled files
 dist/
+/site/generated/
+/site/.hugo_build.lock
 
 ### Sass ###
 .sass-cache/
