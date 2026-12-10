@@ -30,3 +30,9 @@ tags: ["उभरती प्रौद्योगिकियाँ","ब्�
 <br>
 <br>
 <img src="/images/en/emergingtech/blockchain/blockchain-bitcoin-sample-blocks.png" width=50% alt="बिटकॉइन ब्लॉकचेन ब्लॉक की संरचना" loading="lazy">
+
+{{< box type="note" title="इसे आज़माएँ" >}}
+[Anders Brownworth’s Blockchain Demo](https://andersbrownworth.com/blockchain/blockchain)
+
+शुरुआती ब्लॉक में **Data** बदलें। बदलाव से पहले और बाद के हैश की तुलना करें और देखें कि बाद के ब्लॉक पर क्या असर पड़ता है।
+{{< /box >}}

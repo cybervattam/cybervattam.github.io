@@ -41,3 +41,9 @@ Recursive resolvers are commonly provided by ISPs or public DNS providers. Some 
 | Google | 8.8.8.8 & 8.8.4.4 |
 | Cloudflare | 1.1.1.1 & 1.0.0.1 |
 | OpenDNS | 208.67.222.222 & 208.67.220.220 |
+
+{{< box type="note" title="Try this" >}}
+[Dig Web Interface](https://www.digwebinterface.com/)
+
+Look up `cybervattam.com` with **Trace** enabled. Identify the root, `.com`, and authoritative DNS stages in the results. You can do this entirely in your browser.
+{{< /box >}}

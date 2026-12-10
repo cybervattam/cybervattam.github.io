@@ -24,3 +24,9 @@ DNSSEC-specific records:
 - __DS Record__ – Stores the hash of the DNSKEY record for delegation.
 - __NSEC and NSEC3 Records__ – Explicitly show that a record does not exist.
 - __CDNSKEY and CDS Records__ – Used to update DS records in a child zone from the parent zone.
+
+{{< box type="note" title="Try this" >}}
+[Mess with DNS](https://messwithdns.net/)
+
+Add a TXT record to the practice subdomain, then look up its TXT records to confirm your value appears. The sandbox provides the subdomain.
+{{< /box >}}

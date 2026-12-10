@@ -27,6 +27,9 @@
       {{ else }}
       <a class="site-nav__link" href="{{ "/events/" | relLangURL }}">{{ i18n "navEvents" | default "Events" }}</a>
       {{ end }}
+      {{ with site.GetPage "/playground" }}
+      <a class="site-nav__link" href="{{ .RelPermalink }}"{{ if eq $ . }} aria-current="page"{{ end }}>{{ .Title }}</a>
+      {{ end }}
       <span class="site-nav__spacer"></span>
       <button class="site-search__trigger" type="button" data-search-open aria-label="{{ i18n "searchSite" }}" title="{{ i18n "searchSite" }}">
         <span aria-hidden="true">⌕</span>

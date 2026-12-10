@@ -32,3 +32,9 @@ becomes:
 - IPv6 addresses are much larger than IPv4 addresses.
 - The format is hierarchical and designed for efficient routing.
 - Compression improves readability without changing the address value.
+
+{{< box type="note" title="Try this" >}}
+[IPv6 Address Compression Practice](https://techknowsurge.com/interactive-tools/ipv6-address-compression-practice)
+
+Shorten full IPv6 addresses and expand compressed ones back to eight groups. Submit your answers to check them in the browser.
+{{< /box >}}

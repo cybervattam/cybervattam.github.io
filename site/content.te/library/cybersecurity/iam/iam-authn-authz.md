@@ -34,3 +34,17 @@ __సరైన ప్రాప్యతను ఇవ్వడం__
 ఇది నిర్దిష్ట వనరుల కోసం వినియోగదారుకు ఉన్న ప్రాప్యతలను నిర్ణయిస్తుంది.
 
 ధృవీకరణ తర్వాత ఈ ప్రక్రియ జరుగుతుంది.
+
+{{< box type="note" title="ఇది ప్రయత్నించండి" >}}
+[Open Policy Agent Playground](https://play.openpolicyagent.org/)
+
+నమూనా పాలసీ స్థానంలో కింద ఇచ్చిన Rego కోడ్‌ను పెట్టి, **INPUT**లో `{"role":"student"}` నమోదు చేయండి. సవరించడానికి అనుమతి వస్తుందో ఊహించి **Evaluate** నొక్కండి. `teacher`తో మళ్లీ చేసి `allow_edit` ఫలితాలను పోల్చండి. ఈ అభ్యాసాన్ని బ్రౌజర్‌లోనే చేయవచ్చు.
+
+~~~rego
+package classroom
+
+default allow_edit := false
+
+allow_edit if input.role == "teacher"
+~~~
+{{< /box >}}

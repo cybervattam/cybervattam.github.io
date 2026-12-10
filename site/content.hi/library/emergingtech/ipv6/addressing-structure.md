@@ -32,3 +32,9 @@ Example:
 - IPv6 एड्रेस IPv4 एड्रेस से बहुत बड़े होते हैं।
 - फॉर्मेट पदानुक्रमित है और प्रभावी रूटिंग के लिए डिजाइन किया गया है।
 - संपीड़न एड्रेस का मान बदले बिना पठनीयता सुधारता है।
+
+{{< box type="note" title="इसे आज़माएँ" >}}
+[IPv6 Address Compression Practice](https://techknowsurge.com/interactive-tools/ipv6-address-compression-practice)
+
+पूरे IPv6 पतों को छोटा करें और संक्षिप्त पतों को फिर से आठ समूहों में लिखें। जवाब सबमिट करके ब्राउज़र में उनकी जाँच करें।
+{{< /box >}}

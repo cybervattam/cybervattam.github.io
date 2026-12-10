@@ -33,3 +33,17 @@ __पहचान को अधिकार प्रदान करना__
 यह विशिष्ट संसाधनों तक उपयोगकर्ता की अनुमतियों की जाँच करता है।
 
 यह प्रमाणीकरण के बाद होता है।
+
+{{< box type="note" title="इसे आज़माएँ" >}}
+[Open Policy Agent Playground](https://play.openpolicyagent.org/)
+
+उदाहरण नीति की जगह नीचे दिया गया Rego कोड डालें और **INPUT** में `{"role":"student"}` लिखें। अनुमान लगाएँ कि संपादन की अनुमति मिलेगी या नहीं, फिर **Evaluate** पर क्लिक करें। `teacher` के साथ दोहराएँ और `allow_edit` के नतीजों की तुलना करें। यह अभ्यास ब्राउज़र में करें।
+
+~~~rego
+package classroom
+
+default allow_edit := false
+
+allow_edit if input.role == "teacher"
+~~~
+{{< /box >}}

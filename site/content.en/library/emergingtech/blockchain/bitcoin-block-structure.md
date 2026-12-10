@@ -30,3 +30,9 @@ tags: ["Emerging Technology","Blockchain"]
 <br>
 <br>
 <img src="/images/en/emergingtech/blockchain/blockchain-bitcoin-sample-blocks.png" width=50% alt="Bitcoin Block Structure" loading="lazy">
+
+{{< box type="note" title="Try this" >}}
+[Anders Brownworth’s Blockchain Demo](https://andersbrownworth.com/blockchain/blockchain)
+
+Change the **Data** in an early block. Compare its hash before and after the change, and observe what happens to the blocks that follow.
+{{< /box >}}

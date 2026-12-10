@@ -33,3 +33,17 @@ It is performed by checking the permissions or privileges granted to the user by
 It verifies the user's permissions for specific resources.
 
 It takes place after authentication is complete.
+
+{{< box type="note" title="Try this" >}}
+[Open Policy Agent Playground](https://play.openpolicyagent.org/)
+
+Replace the sample policy with the Rego below and set **INPUT** to `{"role":"student"}`. Predict whether editing is allowed, then click **Evaluate**. Repeat with `teacher` and compare the `allow_edit` results. The playground runs in your browser.
+
+~~~rego
+package classroom
+
+default allow_edit := false
+
+allow_edit if input.role == "teacher"
+~~~
+{{< /box >}}

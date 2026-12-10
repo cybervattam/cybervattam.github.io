@@ -30,3 +30,9 @@ tags: ["ఉద్భవిస్తున్న సాంకేతికతల�
 <br>
 <br>
 <img src="/images/en/emergingtech/blockchain/blockchain-bitcoin-sample-blocks.png" width=50% alt="బిట్‌కాయిన్ బ్లాక్‌చైన్ బ్లాక్ నిర్మాణం" loading="lazy">
+
+{{< box type="note" title="ఇది ప్రయత్నించండి" >}}
+[Anders Brownworth’s Blockchain Demo](https://andersbrownworth.com/blockchain/blockchain)
+
+మొదట్లో ఉన్న ఒక బ్లాక్‌లో **Data**ను మార్చండి. మార్పుకు ముందు, తర్వాత హ్యాష్‌లను పోల్చి, ఆ తర్వాతి బ్లాక్‌లకు ఏమవుతుందో గమనించండి.
+{{< /box >}}

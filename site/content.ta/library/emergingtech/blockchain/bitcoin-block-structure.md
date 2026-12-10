@@ -30,3 +30,9 @@ tags: ["நவீனத் தொழில்நுட்பங்கள்","�
 <br>
 <br>
 <img src="/images/ta/emergingtech/blockchain/blockchain-bitcoin-chain-sample-ta.svg" width=50% alt="பிட்காயின் கட்டச்சங்கிலி கட்டத்தின் உறுப்புகள்" loading="lazy">
+
+{{< box type="note" title="இதை முயன்று பாருங்கள்" >}}
+[Anders Brownworth’s Blockchain Demo](https://andersbrownworth.com/blockchain/blockchain)
+
+தொடக்கத்தில் உள்ள ஒரு தொகுதியின் **Data** புலத்தை மாற்றுங்கள். மாற்றத்துக்கு முன்னும் பின்னும் அதன் ஹாஷை ஒப்பிட்டு, அடுத்தடுத்த தொகுதிகளுக்கு என்ன நடக்கிறது என்பதைக் கவனியுங்கள்.
+{{< /box >}}

@@ -30,3 +30,9 @@ tags: ["ഉയരുന്ന സാങ്കേതികവിദ്യകൾ",
 <br>
 <br>
 <img src="/images/en/emergingtech/blockchain/blockchain-bitcoin-sample-blocks.png" width=50% alt="ബിറ്റ്കോയിൻ ബ്ലോക്ക് ഘടന" loading="lazy">
+
+{{< box type="note" title="ഇത് പരീക്ഷിക്കൂ" >}}
+[Anders Brownworth’s Blockchain Demo](https://andersbrownworth.com/blockchain/blockchain)
+
+ആദ്യത്തെ ഏതെങ്കിലും ബ്ലോക്കിലെ **Data** മാറ്റുക. മാറ്റത്തിനു മുമ്പും ശേഷവുമുള്ള ഹാഷുകൾ താരതമ്യം ചെയ്യുക. തുടർന്നുള്ള ബ്ലോക്കുകൾക്ക് എന്ത് സംഭവിക്കുന്നുവെന്ന് നിരീക്ഷിക്കുക.
+{{< /box >}}

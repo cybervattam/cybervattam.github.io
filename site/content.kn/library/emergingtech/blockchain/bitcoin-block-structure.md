@@ -30,3 +30,9 @@ tags: ["ಹೊರಹೊಮ್ಮುತ್ತಿರುವ ತಂತ್ರಜ್�
 <br>
 <br>
 <img src="/images/en/emergingtech/blockchain/blockchain-bitcoin-sample-blocks.png" width=50% alt="ಬಿಟ್‌ಕಾಯಿನ್ ಬ್ಲಾಕ್‌ಚೈನ್ ಬ್ಲಾಕ್‌ನ ರಚನೆ" loading="lazy">
+
+{{< box type="note" title="ಇದನ್ನು ಪ್ರಯತ್ನಿಸಿ" >}}
+[Anders Brownworth’s Blockchain Demo](https://andersbrownworth.com/blockchain/blockchain)
+
+ಆರಂಭದ ಬ್ಲಾಕ್‌ನ **Data** ಬದಲಿಸಿ. ಬದಲಾವಣೆಯ ಮೊದಲು ಮತ್ತು ನಂತರದ ಹ್ಯಾಶ್‌ಗಳನ್ನು ಹೋಲಿಸಿ ಹಾಗೂ ಮುಂದಿನ ಬ್ಲಾಕ್‌ಗಳಿಗೆ ಏನಾಗುತ್ತದೆ ಎಂಬುದನ್ನು ಗಮನಿಸಿ.
+{{< /box >}}

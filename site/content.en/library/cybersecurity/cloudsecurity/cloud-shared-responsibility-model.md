@@ -17,3 +17,9 @@ The provider is responsible for securing the infrastructure beneath the customer
 ### Security Controls
 
 The model requires organizations to align identity, governance, configuration, monitoring, and auditing practices with the cloud provider’s model.
+
+{{< box type="note" title="Try this" >}}
+[Microsoft Learn – Describe Cloud Computing](https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/)
+
+Read the shared responsibility unit and take the module assessment. You can complete the exercise without deploying Azure resources. Sign in to record a pass on your Microsoft Learn profile.
+{{< /box >}}

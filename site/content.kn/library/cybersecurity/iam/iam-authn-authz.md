@@ -40,3 +40,17 @@ tags: ["ಸೈಬರ್ ಸುರಕ್ಷತೆ","ಗುರುತು ಮತ್�
 ನಿರ್ದಿಷ್ಟ ಸಂಪನ್ಮೂಲಗಳಿಗಾಗಿ ಬಳಕೆದಾರರ ದೃಢೀಕರಣ / ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ
 
 ಪರಿಶೀಲನೆಯ ನಂತರ ಸಂಭವಿಸುತ್ತದೆ
+
+{{< box type="note" title="ಇದನ್ನು ಪ್ರಯತ್ನಿಸಿ" >}}
+[Open Policy Agent Playground](https://play.openpolicyagent.org/)
+
+ಮಾದರಿ ನೀತಿಯ ಬದಲು ಕೆಳಗಿನ Rego ಕೋಡ್ ಹಾಕಿ ಮತ್ತು **INPUT** ನಲ್ಲಿ `{"role":"student"}` ನಮೂದಿಸಿ. ಸಂಪಾದನೆಗೆ ಅನುಮತಿ ಸಿಗುತ್ತದೆಯೇ ಎಂದು ಊಹಿಸಿ, ನಂತರ **Evaluate** ಒತ್ತಿ. `teacher` ಬಳಸಿ ಪುನರಾವರ್ತಿಸಿ ಮತ್ತು `allow_edit` ಫಲಿತಾಂಶಗಳನ್ನು ಹೋಲಿಸಿ. ಈ ಅಭ್ಯಾಸವನ್ನು ಬ್ರೌಸರ್‌ನಲ್ಲಿಯೇ ಮಾಡಬಹುದು.
+
+~~~rego
+package classroom
+
+default allow_edit := false
+
+allow_edit if input.role == "teacher"
+~~~
+{{< /box >}}

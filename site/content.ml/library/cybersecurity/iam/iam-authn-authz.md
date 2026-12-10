@@ -34,3 +34,17 @@ __ഐഡന്റിറ്റിക്ക് അനുമതികൾ നൽക�
 നിർദ്ദിഷ്ട വിഭവങ്ങൾക്കുള്ള ഉപയോക്താവിന്റെ അനുമതികൾ ഇത് പരിശോധിക്കുന്നു.
 
 ഓതന്റിക്കേഷൻ പൂർത്തിയായ ശേഷമാണ് ഇത് നടക്കുന്നത്.
+
+{{< box type="note" title="ഇത് പരീക്ഷിക്കൂ" >}}
+[Open Policy Agent Playground](https://play.openpolicyagent.org/)
+
+മാതൃകാ നയത്തിനു പകരം താഴെയുള്ള Rego കോഡ് ചേർത്ത് **INPUT** ആയി `{"role":"student"}` നൽകുക. തിരുത്താൻ അനുമതി ലഭിക്കുമോ എന്ന് ഊഹിച്ചശേഷം **Evaluate** അമർത്തുക. `teacher` ഉപയോഗിച്ച് ആവർത്തിച്ച് `allow_edit` ഫലങ്ങൾ താരതമ്യം ചെയ്യുക. പരിശീലനം ബ്രൗസറിൽ തന്നെ ചെയ്യാം.
+
+~~~rego
+package classroom
+
+default allow_edit := false
+
+allow_edit if input.role == "teacher"
+~~~
+{{< /box >}}

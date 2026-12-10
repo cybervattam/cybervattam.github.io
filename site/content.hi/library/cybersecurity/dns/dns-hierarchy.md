@@ -31,3 +31,8 @@ DNS क्वेरी में यह पहला स्टॉप होत�
 | OpenDNS | 208.67.222.222 & 208.67.220.220 |
 
 
+{{< box type="note" title="इसे आज़माएँ" >}}
+[Dig Web Interface](https://www.digwebinterface.com/)
+
+**Trace** चालू करके `cybervattam.com` खोजें। नतीजों में रूट, `.com` और आधिकारिक DNS सर्वर वाले चरण पहचानें। यह अभ्यास ब्राउज़र में ही करें।
+{{< /box >}}
